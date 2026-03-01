@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:en.wikipedia.org)",
+      "Bash(python3:*)",
+      "WebFetch(domain:www.rogerebert.com)",
+      "WebFetch(domain:tropedia.fandom.com)",
+      "Bash(echo \"$id: still running or no output\" done)",
+      "WebFetch(domain:www.bfi.org.uk)",
+      "WebFetch(domain:www.theyshootpictures.com)",
+      "WebFetch(domain:letterboxd.com)",
+      "WebFetch(domain:100films.co.uk)"
+    ]
+  }
+}

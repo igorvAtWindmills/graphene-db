@@ -1,0 +1,246 @@
+{
+  "main": {
+    "id": "e3c43dc0c0bd4115",
+    "type": "split",
+    "children": [
+      {
+        "id": "52e297c4760a08d6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "99c573b52a62b5eb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "movies/Dr Strangelove.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Dr Strangelove"
+            }
+          }
+        ]
+      },
+      {
+        "id": "1748e9a8b8a77de7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "848547a9790c1ec9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "movies/2001 A Space Odyssey.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2001 A Space Odyssey"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d5b13bd3880c9b5d",
+    "type": "split",
+    "children": [
+      {
+        "id": "a6f71c8bcf164bc4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6c86c63e16e06c98",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f8c44585b2ef2b49",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "outer wilds",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e2327981d4c7e4da",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8c8f74cc5a7cdb16",
+    "type": "split",
+    "children": [
+      {
+        "id": "56f895231e150950",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "66e8175b33a3ae2d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Welcome.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Welcome"
+            }
+          },
+          {
+            "id": "447c3006a170897c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "2c37264dfd4b5334",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "3365e786ad9c568d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "4618b3f5075dff3a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "848547a9790c1ec9",
+  "lastOpenFiles": [
+    "people/Jüri Järvet.md",
+    "people/Jüri Järvet.md.tmp.3732384.1772367808850",
+    "people/Marisa Berenson.md",
+    "people/Marisa Berenson.md.tmp.3732384.1772367803771",
+    "people/Sue Lyon.md",
+    "people/Sue Lyon.md.tmp.3732384.1772367798561",
+    "people/Leonard Rossiter.md",
+    "people/Leonard Rossiter.md.tmp.3732384.1772367790938",
+    "people/Hardy Krüger.md",
+    "people/Hardy Krüger.md.tmp.3732384.1772367785879",
+    "people/Natalya Bondarchuk.md",
+    "people/Natalya Bondarchuk.md.tmp.3732384.1772367780098",
+    "people/Patrick Magee.md",
+    "people/Patrick Magee.md.tmp.3732384.1772367774101",
+    "people/Ryan O'Neal.md",
+    "people/Ryan O'Neal.md.tmp.3732384.1772367767171",
+    "people/Elisha Cook Jr..md",
+    "people/Elisha Cook Jr..md.tmp.3732384.1772367756694",
+    "people/Marie Windsor.md",
+    "people/Marie Windsor.md.tmp.3732384.1772367749068",
+    "people/Donatas Banionis.md",
+    "people/Shelley Duvall.md",
+    "people/Jim Thompson.md",
+    "people/Anatoly Solonitsyn.md",
+    "people/Wendy Carlos.md",
+    "people/R. Lee Ermey.md",
+    "people/Arthur C. Clarke.md",
+    "people/James Mason.md",
+    "people/Nicole Kidman.md",
+    "people/Tom Cruise.md",
+    "people/Kirk Douglas.md",
+    "people/Malcolm McDowell.md",
+    "people/Jack Nicholson.md",
+    "people/Keenan Wynn.md",
+    "people/Slim Pickens.md",
+    "people/Sterling Hayden.md"
+  ]
+}
